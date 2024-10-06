@@ -104,7 +104,7 @@ Pressing **Esc** or **Ctrl + D** will deselect the current selection if there is
 
 Palettes can be selected within the palette popup, click the **Palette** button to bring up this popup. In the popup you will see the file path of the palette folder and a list any available palettes in there. Currently palettes must be manually added to the palette folder to be used.
 
-Palette files use the Paint.net TXT format: A plain text file with colours all on separate lines in the format FF6df7c1 where the first two characters represent the transparency. You can name the palette my adding a line like: `;Palette Name: My Palette`
+Palette files use the Paint.net TXT format: A plain text file with colours all on separate lines in the hex format RGBA without a hashtag e.g. FF0000FF would be red. You can name the palette my adding a line like: `;Palette Name: My Palette` otherwise filename will be used. The extension of the palette file does not matter.
 
 ## Top Menu
 
